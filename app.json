@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "247App",
+    "slug": "247app",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#f3efe6"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.247agent.app"
+    },
+    "android": {
+      "package": "com.247agent.app"
+    }
+  }
+}
