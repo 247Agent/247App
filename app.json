@@ -5,7 +5,10 @@
     "version": "0.1.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
+    "icon": "./assets/247A.png",
     "splash": {
+      "image": "./assets/247A.png",
+      "resizeMode": "contain",
       "backgroundColor": "#f3efe6"
     },
     "assetBundlePatterns": [
@@ -13,9 +16,14 @@
     ],
     "ios": {
       "supportsTablet": true,
+      "icon": "./assets/247A.png",
       "bundleIdentifier": "com.247agent.app"
     },
     "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/247A.png",
+        "backgroundColor": "#f3efe6"
+      },
       "package": "com.247agent.app"
     }
   }
