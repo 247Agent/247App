@@ -11,5 +11,8 @@ The current shell focuses on the information architecture needed for the final e
 - contacts view that surfaces desktop-paired personas
 - a chat composer that preserves markdown, code, and inline LaTeX text
 - a clear handoff to desktop for creating agent personas
+- direct `expo-asset` and `expo-constants` dependencies so `expo run:ios` can autolink the native Expo modules it needs
 
 The next implementation step is to wire this shell to the shared relay API and a mobile-safe Signal store backed by iOS Keychain / Android Keystore while keeping Danger Mode visibly separate from the secure path.
+
+The generated `ios/` project from local Expo prebuild and device-run flows stays untracked in git. Treat it as local build output rather than committed app source.
